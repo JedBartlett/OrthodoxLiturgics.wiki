@@ -53,4 +53,4 @@ as described in the linked pages below:
 
 # Development Tools
 LaTeX and Lillypond are used to create etchings of the music and typeset the the text and etched music.
-Information about how to get set up to compile the services can be found on the [DevelopmentEnvironment] wiki.
+Information about how to get set up to compile the services can be found on the [Development Environment] (https://github.com/JedBartlett/OrthodoxLiturgics/wiki/Development-Environment) wiki.
