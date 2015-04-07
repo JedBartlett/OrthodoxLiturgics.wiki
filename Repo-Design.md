@@ -49,7 +49,7 @@ used to define the look and feel of the .tex documents.
 Each of the above /MusicText/ sub folders will have their own layout,
 as described in the linked pages below:
 
-[Liturgy]
+[Liturgy Layout](https://github.com/JedBartlett/OrthodoxLiturgics/wiki/Liturgy-Layout)
 
 # Development Tools
 LaTeX and Lillypond are used to create etchings of the music and typeset the the text and etched music.
